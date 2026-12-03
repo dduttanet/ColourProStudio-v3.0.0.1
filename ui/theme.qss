@@ -1,0 +1,35 @@
+QMainWindow, QWidget {
+    background-color: #1E1E1E;
+    color: #CCCCCC;
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+QPushButton {
+    background-color: #0078D7;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 3px;
+}
+QPushButton:hover { background-color: #1A8CE8; }
+QPushButton:pressed { background-color: #005A9E; }
+QComboBox {
+    background-color: #252526;
+    color: #CCCCCC;
+    border: 1px solid #3C3C3C;
+    padding: 5px;
+}
+QCheckBox { color: #CCCCCC; }
+QProgressBar {
+    background-color: #252526;
+    border: 1px solid #3C3C3C;
+    text-align: center;
+    color: #CCCCCC;
+}
+QProgressBar::chunk { background-color: #0078D7; }
+QLabel#brand {
+    color: #E8A33D;
+    font-weight: bold;
+    font-size: 15pt;
+}
+QStatusBar { background-color: #252526; color: #CCCCCC; }
